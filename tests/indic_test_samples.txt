@@ -1,0 +1,210 @@
+hindi: नमस्ते, इस प्रयोग में आपका स्वागत है।
+hindi: आज का मौसम बहुत अच्छा है और हम कोडिंग कर रहे हैं।
+hindi: भारत एक बहुत ही सुंदर और विविधताओं वाला देश है।
+hindi: क्या आप मुझे बता सकते हैं कि निकटतम मेट्रो स्टेशन कहाँ है?
+hindi: मुझे भारतीय शास्त्रीय संगीत सुनना बहुत पसंद है।
+hindi: सफलता का रहस्य कड़ी मेहनत और निरंतरता में छिपा है।
+hindi: कृपया मेरे लिए एक कप चाय बना दीजिये।
+hindi: तकनीक हमारे जीवन को हर दिन सरल बना रही है।
+hindi: शिक्षा ही वह हथियार है जिससे दुनिया बदली जा सकती है।
+hindi: आज रात के खाने में क्या बना है?
+hindi: हिमालय की चोटियाँ बर्फ से ढकी हुई बहुत सुंदर लगती हैं।
+hindi: डिजिटल इंडिया से देश के हर कोने में प्रगति हो रही है।
+hindi: स्वास्थ्य ही सबसे बड़ा धन है, इसका ध्यान रखें।
+hindi: मुझे नई भाषाएँ सीखना बहुत रोमांचक लगता है।
+hindi: क्या आप कल की मीटिंग के लिए तैयार हैं?
+hindi: गंगा नदी को भारत में अत्यंत पवित्र माना जाता है।
+hindi: योग और ध्यान से मानसिक शांति प्राप्त होती है।
+hindi: विज्ञान ने नामुमकिन चीज़ों को भी मुमकिन कर दिखाया है।
+hindi: अपने सपनों का पीछा करना कभी न छोड़ें।
+hindi: मेरे पास आज करने के लिए बहुत सारा काम है।
+hindi: क्या आप मेरे साथ बाजार चलना चाहेंगे?
+hindi: बचपन की यादें हमेशा दिल के करीब रहती हैं।
+hindi: ईमानदारी ही सबसे अच्छी नीति है।
+hindi: अंतरिक्ष अनुसंधान में भारत नए आयाम स्थापित कर रहा है।
+hindi: त्यौहारों के दौरान पूरा शहर रोशनी से जगमगा उठता है।
+hindi: सौर मंडल के सभी ग्रहों में पृथ्वी ही जीवन के अनुकूल है।
+hindi: आत्मनिर्भर भारत का सपना हर नागरिक के सहयोग से पूरा होगा।
+hindi: कला और संस्कृति किसी भी राष्ट्र की पहचान होती हैं।
+hindi: आज की भागदौड़ भरी ज़िंदगी में मानसिक तनाव एक बड़ी समस्या है।
+hindi: वनों की कटाई रोकने के लिए कड़े कानून बनाने की ज़रूरत है।
+hindi: क्या आपने हाल ही में कोई अच्छी प्रेरणादायक फिल्म देखी है?
+hindi: भारतीय संविधान दुनिया का सबसे बड़ा लिखित संविधान है।
+hindi: संगीत की कोई भाषा नहीं होती, यह सीधे दिल तक पहुँचता है।
+hindi: साक्षरता दर बढ़ाने के लिए सरकारी योजनाओं का लाभ उठाएँ।
+hindi: हमारे पूर्वजों की विरासत को संजो कर रखना हमारा कर्तव्य है।
+hindi: नई दिल्ली भारत की राजधानी है और यहाँ कई ऐतिहासिक स्मारक हैं।
+hindi: प्रकृति के साथ तालमेल बिठाकर चलना ही मानव हित में है।
+hindi: गरीबी उन्मूलन के लिए सामूहिक प्रयासों की आवश्यकता है।
+hindi: क्या आप मुझे इस गणितीय पहेली को सुलझाने में मदद करेंगे?
+hindi: ग्रामीण पर्यटन से स्थानीय अर्थव्यवस्था को बढ़ावा मिल सकता है।
+hindi: खेलों से न केवल शरीर बल्कि टीम वर्क की भावना भी विकसित होती है।
+hindi: जल संरक्षण के प्रति जागरूकता फैलाना समय की माँग है।
+hindi: प्रेम और करुणा ही विश्व में शांति स्थापित कर सकते हैं।
+hindi: मोबाइल फोन ने संचार के तरीकों को पूरी तरह बदल दिया है।
+hindi: क्या आप इस सप्ताहांत हमारे साथ पिकनिक पर चलेंगे?
+hindi: स्वावलंबन ही उन्नति की पहली सीढ़ी है।
+hindi: पर्यटन से हमें विभिन्न संस्कृतियों को समझने का मौका मिलता है।
+hindi: स्वस्थ भोजन और नियमित व्यायाम लंबी उम्र का राज है।
+hindi: भ्रष्टाचार समाज के विकास में सबसे बड़ी बाधा है।
+hindi: भारतीय शास्त्रीय नृत्य अपनी सुंदरता और मुद्रा के लिए प्रसिद्ध हैं।
+hindi: अंतरिक्ष यात्रियों ने चंद्रमा पर सफलतापूर्वक कदम रखा था।
+hindi: लोकतंत्र में जनता की आवाज़ सबसे शक्तिशाली होती है।
+hindi: नदियों को साफ रखना हमारी नैतिक ज़िम्मेदारी है।
+hindi: क्या आप कल के समारोह के लिए मुख्य अतिथि का स्वागत करेंगे?
+hindi: उद्यमिता से युवाओं के लिए रोज़गार के नए अवसर खुलते हैं।
+hindi: आत्मविश्वास ही कठिन परिस्थितियों से लड़ने की ताकत देता है।
+hindi: पुस्तकालय ज्ञान का वह मंदिर है जहाँ हर सवाल का जवाब मिलता है।
+hindi: सौर ऊर्जा पैनल लगाने से बिजली का बिल कम किया जा सकता है।
+hindi: स्वदेशी उत्पादों का उपयोग करके हम अपनी अर्थव्यवस्था सुधार सकते हैं।
+hindi: क्या आपने आज का ताज़ा समाचार पत्र पढ़ा है?
+hindi: धैर्य और परिश्रम का फल हमेशा मीठा होता है।
+hindi: सड़क सुरक्षा नियमों का पालन करना अनिवार्य है।
+hindi: अहिंसा और शांति का मार्ग ही श्रेष्ठ है।
+hindi: विज्ञान के चमत्कारों ने मानव जीवन को सुखमय बना दिया है।
+hindi: पर्वतारोहण एक साहसिक और चुनौतीपूर्ण खेल है।
+hindi: साइबर सुरक्षा के प्रति हमेशा सतर्क रहना चाहिए।
+hindi: पुराने मित्रों से मिलना हमेशा सुखद अहसास देता है।
+hindi: त्यौहारों पर मिठाइयाँ बाँटना भारतीय परंपरा का हिस्सा है।
+hindi: हर बच्चे को मुफ्त और अनिवार्य शिक्षा का अधिकार है।
+hindi: इंटरनेट बैंकिंग का उपयोग करते समय सावधानी बरतें।
+hindi: क्या आप मेरी इस प्रोजेक्ट रिपोर्ट को एक बार देख सकते हैं?
+hindi: एकता में ही बल है, यह कहावत आज भी सच है।
+hindi: प्रदूषण कम करने के लिए सार्वजनिक वाहनों का उपयोग करें।
+hindi: खेती में नई तकनीकों के प्रयोग से पैदावार बढ़ रही है।
+hindi: कल का दिन आज से बेहतर होगा, ऐसी आशा रखें।
+english: Welcome to the Indian language speech experiment.
+english: This is a test for high-quality English synthesis using Parler.
+english: The quick brown fox jumps over the lazy dog.
+english: Technology is evolving at an unprecedented pace today.
+english: Could you please provide me with the project updates?
+english: Reading books is a great way to expand your knowledge.
+english: The sunset at the beach was absolutely breathtaking.
+english: Innovation distinguishes between a leader and a follower.
+english: Artificial Intelligence is transforming the global economy.
+english: Regular exercise is essential for maintaining a healthy lifestyle.
+english: Would you like to join us for a cup of coffee?
+english: The journey of a thousand miles begins with a single step.
+english: Coding in Python is both powerful and beginner-friendly.
+english: Nature provides us with everything we need for survival.
+english: The conference has been rescheduled for next Thursday.
+english: Sustainable living is the need of the hour for our planet.
+english: Music has no language; it speaks directly to the soul.
+english: Practice makes a man perfect, so keep working hard.
+english: What are your plans for the upcoming weekend?
+english: The library is a quiet place for focused study and research.
+english: Consistency is the key to mastering any new skill.
+english: Space exploration opens up new frontiers for humanity.
+english: Could you explain the basic principles of this experiment?
+english: Travel broadens the mind and enriches our life experiences.
+english: Let's collaborate to build something truly remarkable.
+english: Generative AI is rapidly changing the landscape of creative industries.
+english: Please ensure that all safety protocols are followed in the laboratory.
+english: The architectural heritage of India attracts millions of tourists annually.
+english: Can you explain the correlation between humidity and precipitation?
+english: Financial literacy is an essential skill for the modern generation.
+english: The development of high-speed rail will boost economic connectivity.
+english: Ocean currents play a vital role in regulating the Earth's climate.
+english: Our team is dedicated to providing high-quality software solutions.
+english: The intricate patterns of the snowflake are a marvel of nature.
+english: Please double-check the credentials before granting administrative access.
+english: Urban farming is gaining popularity in metropolitan cities worldwide.
+english: The discovery of penicillin was a turning point in medical history.
+english: Effective time management leads to increased productivity and less stress.
+english: Renewable energy investments have reached an all-time high this year.
+english: Could you summarize the main findings of the clinical trial?
+english: A balanced diet should include a variety of fruits and vegetables.
+english: The concept of a circular economy focuses on minimizing waste.
+english: Learning to code empowers individuals to build their own tools.
+english: The migration patterns of birds are influenced by seasonal changes.
+english: Please acknowledge receipt of the attached confidential documents.
+english: Space tourism is no longer a dream but a developing reality.
+english: Cultural diversity enriches the social fabric of our communities.
+english: The greenhouse effect is the primary cause of global warming.
+english: Can you provide a detailed analysis of the quarterly sales report?
+english: Public speaking skills are crucial for effective professional growth.
+english: The invention of the internet revolutionized global communication.
+english: Sustainable agriculture practices are necessary for food security.
+english: Regular health check-ups can help in the early detection of diseases.
+english: The Great Wall of China is one of the most impressive structures ever built.
+english: Could you help me troubleshoot the connectivity issue with the router?
+english: Cryptographic algorithms ensure the security of online transactions.
+english: The study of philosophy encourages critical thinking and reflection.
+english: Biodiversity hotspots are regions with high levels of unique species.
+english: Please update the software to the latest version for better security.
+english: The marathon will start promptly at six o'clock in the morning.
+english: Exploring the deep sea reveals fascinating bioluminescent creatures.
+english: Emotional intelligence is just as important as technical expertise.
+english: The reforestation project aims to restore the local ecosystem.
+english: Can you identify the key features of this neural network architecture?
+english: A positive attitude can make a significant difference in team morale.
+english: The museum exhibits artifacts from the ancient Indus Valley Civilization.
+english: Please confirm your attendance for the upcoming webinar next week.
+english: Social media has a profound impact on modern political movements.
+english: The James Webb Space Telescope provides unprecedented views of the universe.
+english: Sustainable fashion aims to reduce the environmental footprint of clothing.
+english: Could you translate this technical manual into Spanish and French?
+english: The human brain is the most complex organ in the body.
+english: Proper hydration is vital for maintaining optimal physical performance.
+english: The diplomatic mission focused on strengthening international ties.
+english: Every small step towards conservation helps in protecting the planet.
+hinglish: Apka score bahut acha hai, well done!
+hinglish: Arre yaar, traffic mein stuck ho gaya hoon.
+hinglish: Aaj ka weather kaisa hai, thoda sunny ya cloudy?
+hinglish: Chalo coffee peete hain, mera mood thoda low hai.
+hinglish: Kya new movie dekha tune, reviews kaise hain?
+hinglish: Office ka kaam bahut zyada hai, deadline close aa rahi hai.
+hinglish: Phone charge kar lo, battery bilkul khatam ho rahi hai.
+hinglish: Kya aap ready hain for the presentation today?
+hinglish: Shopping ke liye chalein, kuch naye kapde lene hain.
+hinglish: Meal order karte hain, aaj cooking karne ka mood nahi hai.
+hinglish: Train late hai, station pe wait karna boring ho raha hai.
+hinglish: Please meri profile check kijiye, kuch changes suggest karo.
+hinglish: Meeting reschedule ho gayi hai, ab kal afternoon mein hogi.
+hinglish: Online order kiya tha, delivery kab tak aayegi?
+hinglish: Gym join kiya hai, fitness pe focus karna priority hai.
+hinglish: App ka interface kaafi user-friendly aur fast hai.
+hinglish: Party ka address WhatsApp kar do, location dhundne mein help hogi.
+hinglish: Laptop ki screen flickering kar rahi hai, repair shop jaana padega.
+hinglish: Ticket confirm ho gayi hai, seats window side mili hain.
+hinglish: Kya aapne new software update install kiya? Performance improve hui hai.
+hinglish: Project submission ki deadline extend ho sakti hai kya?
+hinglish: Internet connection unstable hai, bar-bar disconnect ho raha hai.
+hinglish: Chalo bahar dinner karte hain, aaj cooking skip karte hain.
+hinglish: Mera subscription expire ho gaya hai, renew kaise karun?
+hinglish: Presentation ke slides ready hain, bas ek final review baaki hai.
+hinglish: Battery backup kaafi kam hai, power bank carry karna padega.
+hinglish: Customer support se baat hui, unhone solution promise kiya hai.
+hinglish: Kya aapne weekend pe koi trekking plan ki hai?
+hinglish: Login password bhool gaya hoon, reset link bhej do.
+hinglish: Video quality low hai, HD settings check karo.
+hinglish: Shopping mall mein bahut zyada crowd tha, jaldi waapas aa gaye.
+hinglish: Office ki cab cancel ho gayi, ab auto lena padega.
+hinglish: New update mein kaafi bugs hain, developer ko report karo.
+hinglish: Payment gateway down hai, transaction fail ho rahi hai.
+hinglish: Lunch break kab start hoga? Bahut bhook lag rahi hai.
+hinglish: Mobile ka storage full hai, photos cloud pe move kar do.
+hinglish: Exam results declare ho gaye hain, website check karo.
+hinglish: Movie ka trailer dekha, kaafi exciting lag raha hai.
+hinglish: Homework complete karke khelne jaana, warna mummy dategi.
+hinglish: Office mein aaj bahut pressure tha, tension se head-ache ho raha hai.
+hinglish: Flight status check karo, shayad weather ki wajah se delay ho.
+hinglish: Meeting ka agenda share kar do, sabko prepare rehna chahiye.
+hinglish: Kya aapne electricity bill pay kar diya? Last date aaj hi hai.
+hinglish: Amazon se parcel aaya hai, gate pe pick-up kar lo.
+hinglish: Bluetooth connect nahi ho raha, device list refresh karo.
+hinglish: Restaurant ka review acha hai, wahan try karte hain.
+hinglish: Keyboard ki keys stick ho rahi hain, cleaning ki zaroorat hai.
+hinglish: Holiday package dekha kya? Kaafi affordable lag raha hai.
+hinglish: Verification code nahi aaya, resend button click karo.
+hinglish: Office trip plan ho rahi hai, tum chaloge kya?
+hinglish: Profile picture update ki hai, check karke batana kaisi hai.
+hinglish: Salary credit ho gayi hai, aaj treat banti hai.
+hinglish: Car service ke liye deni hai, oil change bhi karana hai.
+hinglish: Kya aapne latest podcast suna? Knowledge kaafi improve hui.
+hinglish: Network range kam hai, calls drop ho rahi hain.
+hinglish: Coding mein error aa raha hai, debug karne mein help karo.
+hinglish: Kal early morning meeting hai, jaldi sona padega.
+hinglish: New headphones ki bass quality kaafi amazing hai.
+hinglish: App permissions check karo, location access off kar do.
+hinglish: Presentation record kar lo, jo log nahi aaye unke kaam aayegi.
